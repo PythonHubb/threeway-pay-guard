@@ -18,7 +18,8 @@ Before a company pays a supplier, ThreeWay Pay Guard compares three documents: t
 
 📱 **90-second preview:** the 3-way check and a live Telegram alert.
 
-SHORT_CLIP_LINK
+https://github.com/user-attachments/assets/ddf2ea78-aaea-4f3a-8b04-29731549942f
+
 
 **Chapters**
 
