@@ -12,9 +12,9 @@ Before a company pays a supplier, ThreeWay Pay Guard compares three documents: t
 
 ⏱️ **Short on time?** This video shows the whole app step by step, with voice-over: how to start it, create the first account, check an invoice, approve and pay, and turn on Telegram and email alerts. The written steps below show the same things as text.
 
-[![ThreeWay Pay Guard: full walkthrough, 13 minutes (click to watch on YouTube)](docs/media/thumbnail.png)](YOUTUBE_LINK)
+[![ThreeWay Pay Guard: full walkthrough, 13 minutes (click to watch on YouTube)](docs/media/thumbnail.png)](https://youtu.be/phBH5DRvUVY)
 
-▶️ **Full walkthrough (13 minutes, 1080p, voice-over):** [watch on YouTube](YOUTUBE_LINK)
+▶️ **Full walkthrough (13 minutes, 1080p, voice-over):** [watch on YouTube](https://youtu.be/phBH5DRvUVY)
 
 📱 **90-second preview:** the 3-way check and a live Telegram alert.
 
