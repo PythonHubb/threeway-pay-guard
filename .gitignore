@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local data and secrets (never commit these)
+data/
+.env
+.env.*
+!.env.example
+
+# Frontend build tools (the built files in app/web/static ARE committed)
+frontend/node_modules/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
